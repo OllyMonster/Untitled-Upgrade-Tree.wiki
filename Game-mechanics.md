@@ -3,7 +3,7 @@
 
 ***
 
-## **upgrade types**
+# **upgrade types**
 
 ### **point upgrades**
 
@@ -56,3 +56,34 @@
 <img width="345" height="91" alt="image" src="https://github.com/user-attachments/assets/c61aa674-d2a5-4068-8290-b1f4bcedc17b" />
 
 ***
+
+# **Upgrade Sub-Types**
+
+An upgrade's sub-type can usually be seen from the symbol in the upgrade's background
+
+***
+
+### **Gain, sub-type**
+
+increases the currencies "***gain per tick***"
+
+***
+
+### **multi / multiplier, sub-type**
+
+increases the currencies "**multi**"
+
+***
+
+### **Tick / tick spd, sub-type**
+
+increases the games "**tick spd**"
+
+***
+
+### **mechanic, sub-type**
+
+adds a new mechanic. *example* : ("***XP multiplies point gain***")
+
+***
+
