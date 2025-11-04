@@ -67,11 +67,19 @@ An upgrade's sub-type can usually be seen from the symbol in the upgrade's backg
 
 increases the currencies "***gain per tick***"
 
+Icon is characterized by an up arrow
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/d4d64ad9-40d0-46e0-a10d-6b3112ed8011" />
+
 ***
 
 ### **multi / multiplier, sub-type**
 
 increases the currencies "**multi**"
+
+Icon is characterized by an X symbol
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/42b78a27-4d05-4c36-840c-a63facedef0a" />
 
 ***
 
@@ -79,11 +87,19 @@ increases the currencies "**multi**"
 
 increases the games "**tick spd**"
 
+Icon is characterized by a clock
+
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/6f6a84c3-20df-4060-b3fe-f10c6197f40d" />
+
 ***
 
 ### **mechanic, sub-type**
 
 adds a new mechanic. *example* : ("***XP multiplies point gain***")
+
+Icon is characterized by a border
+
+<img width="130" height="100" alt="image" src="https://github.com/user-attachments/assets/846fd601-a094-4540-a701-350f9c451b13" />
 
 ***
 
