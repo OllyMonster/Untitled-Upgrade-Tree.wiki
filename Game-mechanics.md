@@ -1,5 +1,4 @@
-# **Game Mechanics**
- 
+
 This part of the wiki will show the basic game mechanics and how they work
 
 ***
