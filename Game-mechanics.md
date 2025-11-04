@@ -49,3 +49,10 @@
 
 ***
 
+### **ERROR Upgrades**
+
+***ERROR Upgrades*** are upgrades that either failed to load, or do not have an upgrade type
+
+<img width="345" height="91" alt="image" src="https://github.com/user-attachments/assets/c61aa674-d2a5-4068-8290-b1f4bcedc17b" />
+
+***
