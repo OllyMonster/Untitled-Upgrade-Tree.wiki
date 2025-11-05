@@ -48,6 +48,72 @@ second modding menu
 
 <img width="644" height="345" alt="image" src="https://github.com/user-attachments/assets/39cd0b7e-9c6a-4474-b473-bee1a2854ead" />
 
+All you really need to know is that each of these lists corresponds to what the upgrade does.
+
+***
+
+## **List Types**
+
+### **Upgrade Effect**
+
+
+
+***
+
+### **Upgrade Price**
+
+
+
+***
+
+### **XP price**
+
+
+
+***
+
+### **Points Gain**
+
+
+
+***
+
+### **Points Multi**
+
+
+
+***
+
+### **Upgrade Effect**
+
+
+
+***
+
+### **Upgrade Effect**
+
+
+
+***
+
+### **Upgrade Effect**
+
+
+
+***
+
+### **Upgrade Effect**
+
+
+
+***
+
+### **Upgrade Effect**
+
+
+
+***
+
 
 
 
