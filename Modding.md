@@ -54,67 +54,137 @@ All you really need to know is that each of these lists corresponds to what the 
 
 ## **List Types**
 
-### **Upgrade Effect**
+### **Tick Gain**
 
+Tick spd will increase depending on number.
 
+<img width="101" height="186" alt="image" src="https://github.com/user-attachments/assets/a34df482-d4cb-42ec-b2c0-f2a286ae63ec" />
 
 ***
 
 ### **Upgrade Price**
 
-
+Price of Upgrade ***(in Points / Alpha)*** depending on number.
 
 ***
 
 ### **XP price**
 
+price of upgrade ***(in XP / Beta)*** depending on number.
 
+<img width="99" height="169" alt="image" src="https://github.com/user-attachments/assets/40ef288b-5209-41b9-89cf-25fedb80638d" />
 
 ***
 
 ### **Points Gain**
 
+increases ***Points Per Tick*** depending on number.
 
+<img width="113" height="181" alt="image" src="https://github.com/user-attachments/assets/b7c0706a-4bc4-4666-a9d8-21008e0438e4" />
 
 ***
 
 ### **Points Multi**
 
+increases ***points multiplier*** depending on number.
 
+<img width="98" height="181" alt="image" src="https://github.com/user-attachments/assets/1c0417b9-1ab0-4d2d-931d-77e01309d36f" />
 
 ***
 
+### **XP Gain**
+
+increases ***XP Per Tick*** depending on number.
+
+<img width="99" height="169" alt="image" src="https://github.com/user-attachments/assets/f286348d-794f-4444-b455-325cdb5a730b" />
+
+***
+
+### **XP Multi**
+
+increases ***XP Multiplier*** depending on number.
+
+<img width="99" height="169" alt="image" src="https://github.com/user-attachments/assets/2ae1d2a5-6926-49fb-b5f8-658868ceab3e" />
+
+***
+
+### **MEGA Gain**
+
+increases ***MEGA Multi*** depending on number.
+
+<img width="101" height="178" alt="image" src="https://github.com/user-attachments/assets/3c4824de-fa9b-43cb-a690-73a40e0cce34" />
+
+***
+
+### **Time Gain**
+
+increases ***Time Per Tick*** depending on number.
+
+<img width="101" height="186" alt="image" src="https://github.com/user-attachments/assets/034d8ab1-2918-4faf-a779-e78120dff815" />
+
+***
+
+### **Time Multi**
+
+increases ***Time Multiplier*** depending on number.
+
+<img width="101" height="186" alt="image" src="https://github.com/user-attachments/assets/ba49fc71-f8ec-4a4a-b810-7a698f42a4f8" />
+
+***
+
+### **Clicks Gain**
+
+increases ***Clicks per Click*** depending on number.
+
+<img width="101" height="186" alt="image" src="https://github.com/user-attachments/assets/8c096918-ffbc-4a2c-accb-ba198938f625" />
+
+***
+### **Clicks Multi**
+
+increases ***Click Multiplier*** depending on number.
+
+<img width="101" height="186" alt="image" src="https://github.com/user-attachments/assets/a433b42a-420b-40bd-95fb-0f6b680477cb" />
+
+***
+### **Upgrades X**
+
+upgrade's X position. ***(Can be used to remove Upgrades)***
+
+<img width="101" height="202" alt="image" src="https://github.com/user-attachments/assets/18ee3563-e378-4d18-aa02-14dec08ad90f" />
+
+***
+### **Upgrades Y**
+
+upgrade's Y position. ***(Can be used to remove Upgrades)***
+
+<img width="101" height="202" alt="image" src="https://github.com/user-attachments/assets/10647c43-084a-4062-a5e6-91357a0982a9" />
+
+***
 ### **Upgrade Effect**
 
+Description of Upgrade ***(Is shown on Upgrade Info)*** .
 
-
-***
-
-### **Upgrade Effect**
-
-
+<img width="219" height="168" alt="image" src="https://github.com/user-attachments/assets/3047f18a-a02c-4756-a0b1-939c6c76b0cb" />
 
 ***
+### **Upgrade Type**
 
-### **Upgrade Effect**
+What type the upgrade is. ***(used to select looks and events)***
 
+A list of every upgrade type can be found here >
 
-
-***
-
-### **Upgrade Effect**
-
-
+<img width="212" height="358" alt="image" src="https://github.com/user-attachments/assets/9d87b21d-dadb-4028-9933-ac4527fb086b" />
 
 ***
+### **Upg Rq**
 
-### **Upgrade Effect**
+This list is much more complicated and will need an entire section for it.
+But in short, this list tells how upgrades connect to other upgrades.
+The section for how this works can be found here >
 
-
+<img width="115" height="154" alt="image" src="https://github.com/user-attachments/assets/f966a711-4df3-4ad5-9381-6594303969da" />
 
 ***
-
-
 
 
 
