@@ -66,6 +66,8 @@ Tick spd will increase depending on number.
 
 Price of Upgrade ***(in Points / Alpha)*** depending on number.
 
+<img width="112" height="178" alt="image" src="https://github.com/user-attachments/assets/549ccff2-441a-41de-8731-0c2411be1b36" />
+
 ***
 
 ### **XP price**
