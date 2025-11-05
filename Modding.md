@@ -173,7 +173,7 @@ Description of Upgrade ***(Is shown on Upgrade Info)*** .
 
 What type the upgrade is. ***(used to select looks and events)***
 
-A list of every upgrade type can be found here >
+A list of every upgrade type can be found down below
 
 <img width="212" height="358" alt="image" src="https://github.com/user-attachments/assets/9d87b21d-dadb-4028-9933-ac4527fb086b" />
 
@@ -187,6 +187,112 @@ The section for how this works can be found here >
 <img width="115" height="154" alt="image" src="https://github.com/user-attachments/assets/f966a711-4df3-4ad5-9381-6594303969da" />
 
 ***
+
+## **Upgrade Types**
+
+mixed
+
+<img width="306" height="215" alt="image" src="https://github.com/user-attachments/assets/f5f5fca6-5169-4b24-a8de-bf33ed63cd81" />
+
+***
+
+main_start
+
+<img width="293" height="285" alt="image" src="https://github.com/user-attachments/assets/41efa0ed-25c0-4696-9d8f-3f756ea0c77e" />
+
+***
+
+Gain
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/fea0e455-069b-4a87-a21e-94dce7051980" />
+
+***
+
+Multi
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/87e4b2b7-f432-488c-8c8a-640c28172154" />
+
+***
+
+XP_start
+
+<img width="286" height="261" alt="image" src="https://github.com/user-attachments/assets/34bbd8e3-e4c2-4066-a4d3-c56fad55bc93" />
+
+***
+
+XP_gain
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/c39ce8ff-97ac-4690-b2c0-9d33c68aa153" />
+
+***
+
+XP_multi
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/80c54319-5b9a-4c6c-85a0-bc13f4baa43f" />
+
+***
+
+tick
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/9f6f8366-0231-4231-8896-1daa3bdc9fad" />
+
+***
+
+MEGA_start
+
+<img width="286" height="261" alt="image" src="https://github.com/user-attachments/assets/3e77024a-388a-4790-b8da-0e93255d07b8" />
+
+***
+
+MEGA
+
+<img width="258" height="188" alt="image" src="https://github.com/user-attachments/assets/5f133edc-0cc7-4719-96d8-705bfb91cc5f" />
+
+***
+
+clicks_start
+
+<img width="286" height="261" alt="image" src="https://github.com/user-attachments/assets/d9322bdc-26fd-4dbf-ae6f-041d42e3ce3e" />
+
+***
+
+click_gain
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/dc978a1c-40ec-4e73-8828-4728760afd87" />
+
+***
+
+click_multi
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/9d90e5d7-e364-4a7c-98ce-fcba99193622" />
+
+***
+
+time_start
+
+<img width="286" height="261" alt="image" src="https://github.com/user-attachments/assets/dc05c1bc-34ac-41df-b06f-0cbf18e3a257" />
+
+***
+
+time_gain
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/d946d5b3-2121-4f9c-b954-fc699433316d" />
+
+***
+
+time_multi
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/35e31961-0d43-484b-bb9a-a14c4d917ed9" />
+
+***
+
+69
+
+<img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/16d2ea69-049e-413d-aa19-091efe1e018b" />
+
+***
+
+
 
 
 
