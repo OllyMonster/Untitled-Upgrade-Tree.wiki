@@ -36,11 +36,17 @@ List editing is one of the most important things to know when modding.
 
 But don't be scared of how complicated the modding menu may look at first, but in reality, it's actually very simple.
 
-<img width="322" height="691" alt="image" src="https://github.com/user-attachments/assets/c8a89101-0ce4-48fc-8a51-552a5ca0fe64" />
+***
 
-**
+first modding menu
 
-<img width="322" height="691" alt="image" src="https://github.com/user-attachments/assets/39cd0b7e-9c6a-4474-b473-bee1a2854ead" />
+<img width="644" height="345" alt="image" src="https://github.com/user-attachments/assets/c8a89101-0ce4-48fc-8a51-552a5ca0fe64" />
+
+***
+
+second modding menu
+
+<img width="644" height="345" alt="image" src="https://github.com/user-attachments/assets/39cd0b7e-9c6a-4474-b473-bee1a2854ead" />
 
 
 
