@@ -286,7 +286,7 @@ The section for how this works can be found here >
 
 ***
 
-**69**
+6 9
 
 <img width="286" height="204" alt="image" src="https://github.com/user-attachments/assets/16d2ea69-049e-413d-aa19-091efe1e018b" />
 
